@@ -1,0 +1,17 @@
+{
+ "corpus": "ch/geneva/acts",
+ "path": "switzerland/geneva/acts",
+ "acts": 737,
+ "future_branch": "futur",
+ "publisher": "Chancellerie d'Etat de Genève, Service de la législation (SILGENEVE)",
+ "name": "Geneva",
+ "code": "CH-GE",
+ "language": "fr",
+ "coverage": "737 acts, 737 dated versions from 1923-01-01 to 2026-10-27; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "1923-01-01",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Chancellerie d'Etat de Genève, Service de la législation (SILGENEVE).",
+ "in_force_trailer": "In-force"
+}
